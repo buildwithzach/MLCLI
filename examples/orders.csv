@@ -1,0 +1,7 @@
+order_id,order_date,country,discount_code,product_title,variant_title,vendor,sku,quantity,net_sales
+1001,2026-01-10,US,SPRING10,Performance Tee,Black / M,Acme,TEE-BLK-M,1,29.00
+1002,2026-01-11,US,,Performance Tee,Black / L,Acme,TEE-BLK-L,1,29.00
+1003,2026-01-13,CA,VIP20,Travel Bottle,Silver,HydroCo,BTL-SLV,1,35.00
+1004,2026-01-15,US,,Yoga Mat,Blue,FitnessPro,MAT-BLU,1,49.00
+1005,2026-01-18,,WELCOME,Travel Bottle,Black,HydroCo,BTL-BLK,1,35.00
+1006,2026-01-20,GB,,Yoga Mat,Black,FitnessPro,MAT-BLK,1,49.00
