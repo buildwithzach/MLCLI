@@ -1,0 +1,26 @@
+{
+  "name": "margin-leak",
+  "version": "0.1.0",
+  "description": "Ecommerce refund analytics CLI",
+  "type": "module",
+  "bin": {
+    "margin-leak": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run"
+  },
+  "keywords": ["cli", "analytics", "refunds", "ecommerce"],
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0",
+    "csv-parse": "^5.5.6"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
